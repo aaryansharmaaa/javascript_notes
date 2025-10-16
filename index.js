@@ -33,4 +33,4 @@ const getData = async () => {
     .catch((err) => {
       console.log(err);
     });
-};
+}; 
