@@ -1,0 +1,474 @@
+Interview questions.                                                                          
+
+Question 1.
+
+what is the difference between div and span (block and inline element) ?
+
+div and inline element are both the type of element that are used in html for creating the application , div is the block element
+and span is the inline element , div take 100%  width when we declare the div element , and the new div start from the next line
+where as span element are the inline element it take width according to the content , the next element start from the same line.
+
+Question 2. 
+
+What are the styling method in CSS.
+
+Primerly there are four styling method in CSS.
+
+External CSS
+Internal CSS
+Inline   CSS
+External library CSS
+
+Question 3.
+
+What is BOX MODEL ?
+
+Box model is basically the concept how the element are displayed on the web page.
+
+content padding border margin.
+
+Question 4.
+
+What are the type of display properties in CSS ?
+
+Block -- Block element are usually those in which we can apply width and height and they start with new line
+
+Inline -- Inline block are those they take the width according to content , but we cant apply height and width and the new element start with same line
+
+Inline block -- Same propert as of inline but we can apply height and width.
+
+Question 5.
+
+What are the kind of position in CSS ?
+
+Static - If we did't set any property to any element it witll be sticky.
+
+Sticky - Sticky are those element which are going to fix on the certain point of the screen. like the search bar of amazom when we scrool.
+
+Realtive --Relative element are those which are start moving according to the current position (when element move from one place to another it don't leave it space other elemtncant't take it space)
+
+Fixed -- fixed are those which are calculated according to the view port.
+
+Absolute --Absolute element are those which start moving according to the parent element(positioned element) (when element start moving it leave it space menas other element can take it place)
+
+
+--------JAVA SCRIPT---------  
+
+Question
+
+What is java script ?
+
+Answer 
+
+Java script is highlevel , single threded multi purpose programing language that is supported by every browser , so it widly used for creating the 
+web application. 
+
+Question 6.
+
+What are the type of data types in java script ?
+
+Data type are primerly of two type
+
+Primitive --primitive data type are inmutable , and stored directly in the memory string , number, Boolean etc..
+
+Non primitive --Non primitive are those data type that are mutable , and stored by refference memory ie--array, object.
+
+
+Question 7.                                  
+
+What are variable in java script and what are it types ?
+
+Variable are primerly of three type in java script
+
+1. let - let is basically the block scope variable that is used in java script , means the scope is lie inside the block.
+   value can be reassigned.
+
+function hello(){
+    if(true){
+        let a=5;  //The scope of let is block scope it gone remain inside the if only so it cant be accessable.
+    }
+    console.log(a);
+}
+
+2. var - var is the function scope mens the scope of the variable is lie inside the function or the nearest scope.
+
+value can be re assigned
+
+function hello(){
+    if(true){
+        var a=5;  //The scope of var is function scope it gona remain inside the hello function becope the scope is function scope.
+    }
+    console.log(a);
+}
+
+3. Const --Const are basically the block scope means scope is limited to the block, but cant be reasingned or changed.
+
+function hello(){
+    if(true){
+        const a=5;  //The scope of the const varaibe is lie inside the if block we cant access it outside.
+    }  and value cant be re assigned.
+}
+
+
+Question 8.
+
+What is dom ?
+
+Dom stand for the document object model it is the interface of the web document, it represent the structure of the html and xml in the 
+form of the tree where every element is treated as an object and can be manuplated with the help of java script.
+
+Question 9.
+
+What are promisises in java script ?
+
+Promices are the java script object that represent the eventual result of asyncronous operation.(That provide the best method to
+handle the asyncronous code ie api call etc).
+
+there are the multiple stages of the Promices
+
+1. Pending.  means the responce is pending ie reading the file code is blocked.
+2. Fulfill.   means the responce is completly achived.
+3. Rejected.  means the request is Rejected.
+
+Question 10.
+
+What are spread and rest operator.
+
+spread and rest operator are the inbuilt operator that come in java script have same syntax represent with three dot but there workig is different
+
+
+1. spread operator used to collect the value from different container ex array object and store them in the different container.
+
+const arr=[4,5,6];
+
+const arr2=[6,8,9];
+
+const finalArr=[...arr,...arr2];
+
+console.log(finalArr)  // [4,5,6,6,8,9];
+
+
+2. Rest operator used to collect multiple value into single variable array and object often used as parameter in function
+
+function sum(...arg){
+    return arg.reduce((req,req1)=>req+req1,0);   // Now we can pass as many argument we want it is going to return the sum of them.
+}
+
+Question 10
+
+What is set time out and event loop in js ?
+
+Event loop is the mechanism is the concept that is used by java script to handle the asyncronous operation in a non-blocking
+despite being single threaded.
+ 
+setTime out is the inbuilt function that is designed in such a specific way to run the call back after the specific 
+delay.
+
+setTimeout(()=>{
+   console.log("Hello");
+},3000)
+
+Question 
+
+What is call back queue ?
+
+Call back queue is basically the place where the asyncronous code is stand in a queue to get executed and move to the call stack to get
+executed.
+
+Question 11
+
+What is the difference between async and defer ?
+
+Async is the concept where load the script in asyncronous way and execute it when ready.
+
+defer is the concept where it also load the script asyncronous way but wait until the HTML page is not parse.
+
+
+Question 12.
+
+What is critical rendring path ?
+
+Critical rendring path is the concept that is used by the browser where it used HTML,CSS,JAVA SCRIPT into pixel on the screen.
+
+Question 13.
+
+What is closure ?
+
+Closure is the concept when the inner function access the variable of the parent function.
+
+const updateData=()=>{
+    let const=0;
+    function innerFunction(){
+        const++;
+        return count;
+    }
+    return innerFunction; 
+}
+
+const count=updateData();  
+
+count();  output 1.
+count();  output 2.
+count();  output 3.
+
+
+Question 14.
+
+What are pure and impure function in java script ?
+
+Pure function --  Pure function are those which return the same result if the same argument are passed.
+
+function addNumber(a,b){
+    return a+b;
+}      
+
+console.log(2,3);
+console.log(2,3);
+
+
+Inpure function -- Im pure function are those what are going to return the same result with same argument multiple time.
+
+let a=0;
+
+function updateValue(num){
+    a+=num;
+    return a;
+}
+
+console.log(updateValue(5));  output 5;
+console.log(updateValue(5));  output 10;
+
+
+Question 16. 
+
+What are map , filter, reduce function in java script ?
+
+map function is basically used to perform operation on each and every element of an array and it is going to return the new array.
+also it help us to return an transformed array without changing the original array.
+suppose i want to perform an operation where i want to return an array whose value are multiplid by 2 without changing the original array
+for that purpose we can use the map function.
+
+const num=[1,2,3,4,5];
+
+const squared=num.map((num)=>num*num);
+
+console.log(squared);
+
+
+filter --- Filter is the function that is used to perfom operation with some condition applied.
+
+const num=[1,2,3,54,5,6];
+
+const filtered=num.filter((val)=>val%2===0);
+
+console.log(filtered);
+
+reduce --- reduce is the function used in java script to reduce the array in a single value.
+
+const array=[1,2,3,4,5];
+
+const sum=arr.reduce((acc,num)=>acc+num,0);
+console.log(sum);
+
+
+Question 17.
+
+what is compose and curring ?
+
+Compose is basically the concept where we combine two or more than two function into a single function.
+
+const add=(a)=>{
+    return a+2;
+}
+ 
+const multi=(a)=>{
+    return a*2;
+}
+
+const compose=(d,x)=>(y)=>d(x(y));
+
+const finalans=compose(add,multi);
+
+console.log(finalans(2));
+
+
+curring is the concept that convert the multiple argument into series of function.
+
+const add = (a) => (b) => (c) => a + b + c;
+
+console.log(add(4)(5)(2));
+
+
+Quetion.
+
+What is housting in js ?
+
+Housting is the process where we use the function and variable in the top of the program and declaring them in the end.
+
+hello();
+
+function hello(){
+    console.log("Hello my name is aaryan");    
+}
+
+with var key word it shows undefined.
+it not work with let and const.
+
+Question.
+
+what is async and await ?
+
+Async and await is the technique that is used by the programer to handle the asyncronous data 
+
+Async as mention in the name async stand for asyncronous that made the function asyncronous which is going to return promise.
+
+await is the keyword used inside the async function that us used to handle the asyncrouous data and wait to completly load the data.
+   
+
+Question.
+
+What is the nature of java script syncronous or asyncronous ?
+
+Java script is syncronous by nature , but we use it as asyncronous to avoid the blocking of the main thread by using the 
+termonology such as async await etc.
+
+
+Question.
+
+What is throoting and debouncing ?
+
+Throttling is basically the process where we limit the rate of function to get executed , mean function called at most one in specific time
+
+example we applied the function on the scroll event , so every time the scrolling happen in the application the function get executed
+which going to affect the performance of the application.
+
+Debouncing is basically the process where we ensure that the function get execute after certain delay.
+
+example the scroll function get executed after every 3 second or 2 second.
+
+// Debouncing code..........
+
+function debounce(fun,delay){
+    let timeId;
+
+    return function(...args){
+        clearTimeout(timeId);
+        timeId=setTimeout(()=>{
+          fun(...args)
+        },delay)
+    };
+}
+
+
+const execiuted=(query)=>{  
+    console.log("Searchning for",query);
+}
+
+const functionGetExecuted=debounce(execiuted,2000);
+
+functionGetExecuted("Hello");
+functionGetExecuted("Hello");
+functionGetExecuted("Hello");
+functionGetExecuted("Hello");
+functionGetExecuted("Hello");   
+functionGetExecuted("Hello from last");  //Only one call will be done......
+
+
+Throoting
+
+const trottle=(fun,delay)=>{
+    let timeMow=0;
+    return function(...args){
+        const now=Date.now();
+        if(now-timeMow<delay){
+            return ;
+        }
+        timeMow=now;
+        return fun(...args);
+    }
+}
+
+const executed=(query)=>{
+    console.log("The message is sending",query);
+}
+
+const functionExecution=trottle(executed,1000);
+ 
+functionExecution("Hello");
+functionExecution("The value of variation hello");
+functionExecution("The value is granted");
+
+
+Question.
+
+what is the difference between map and forEach ?
+
+Ans.
+
+forEach is used to perform side effect like updation etc, not return new array.
+
+const arr=[1,2,3,4,5];
+
+arr.forEach((itm)=>console.log(itm*2));
+
+map function is used to transform data , and going to return the new array every time.                       
+
+const arr=[1,2,3,4,5];
+
+const final=arr.map((itm)=>itm*2);
+
+console.log(final);
+
+
+Question 
+
+what is this keyword in java script ?
+
+Answer
+
+This keyword is basically used in java script to reffer to the context in which current code is executing.
+
+const Person={
+  firstName:"Aaryan",
+  lastName:"Sharma",
+
+  hello(){
+    console.log("My name is "+this.firstName);
+  }
+}
+
+Person.hello();
+
+Question 
+
+What are templet literals ?
+
+Answer
+
+Templet literals are the feature that was introduce in java script ES6 model , 
+that allow us to create string with the help of backtick and allow us to add numeric value and expression value in our 
+string dynamically.
+
+for exapmle i am storing the age of a person on a variable const age=45 which is numeric value 
+and i want to print the age of the person the form of string "The age of person is age" which is not possible because age is dynamic value 
+for that purpose i am going to use templet literals. that help me to add the age of the person dynamically.
+
+
+Question 
+
+What is object in java script ?
+
+Object are basically the container that are used to store the key pair values. 
+
+expamle i create a object called person the property are first name secondname , age all of them are different type data type 
+
+
+const Person={
+    firstName:"Aarya",
+    lastName:"Sharma",
+    age:45,
+
+    about(){
+        console.log("He is really a good person");
+    }
+}

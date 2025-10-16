@@ -1,0 +1,6 @@
+Question 1.
+
+What is the difference between load balancer and api gateway ?
+
+Answer 
+
