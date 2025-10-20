@@ -1,4 +1,4 @@
-Interview questions.                                                                          
+Interview questions.                                                                           
 
 Question 1.
 
@@ -37,7 +37,7 @@ Inline -- Inline block are those they take the width according to content , but 
 
 Inline block -- Same propert as of inline but we can apply height and width.
 
-Question 5.
+Question 5. 
 
 What are the kind of position in CSS ?
 
@@ -308,7 +308,7 @@ Housting is the process where we use the function and variable in the top of the
 hello();
 
 function hello(){
-    console.log("Hello my name is aaryan");    
+    console.log("Hello my name is aaryan");
 }
 
 with var key word it shows undefined.
